@@ -1,5 +1,5 @@
 summary: A command-line tool for manipulating double-array trie data
 webpage: https://linux.thai.net/~thep/datrie/datrie.html
 version: 0.2.14 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.23/trietool-0.2.14-netbsd-10.0-amd64.release.tar.xz 
-bin-sha: 373866b1db7fbe4eef16cddc7b9eb1a9066af24cb1fdeeee47da4afabfead142
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.30/trietool-0.2.14-netbsd-10.0-amd64.release.tar.xz 
+bin-sha: 77216909c6c545b5a03800afd1bb93e368c45bd88c5bf8f018cf8deea9b10f8a

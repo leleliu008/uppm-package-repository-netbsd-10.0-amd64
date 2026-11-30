@@ -1,5 +1,5 @@
 summary: Arbitrary precision numeric processing language
 webpage: https://www.gnu.org/software/bc
 version: 1.08.2 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.23/bc-1.08.2-netbsd-10.0-amd64.release.tar.xz 
-bin-sha: 4ce8d6959707669e7ebd39ba7cb1223b92be524dca3e04c8f7705e2e9385b267
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.30/bc-1.08.2-netbsd-10.0-amd64.release.tar.xz 
+bin-sha: 5720e4ccce1f7e4b986011ae05d38a40132d7b0bf5600943fd7c1d67879df940

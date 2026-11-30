@@ -1,5 +1,5 @@
 summary: A collection of command-line tools for manipulating PostScript Type 1 fonts
 webpage: https://www.lcdf.org/type/
 version: 1.42 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.23/t1utils-1.42-netbsd-10.0-amd64.release.tar.xz 
-bin-sha: ac95d56a35edf412287d292afa9f43264faf80d905008afe6bee9b440c6314c6
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.30/t1utils-1.42-netbsd-10.0-amd64.release.tar.xz 
+bin-sha: cf2584dd248343bbb71024fb66f79db27aab4a19bc36b6ad12ec5ac49365422d
