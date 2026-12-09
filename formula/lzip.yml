@@ -1,5 +1,5 @@
 summary: LZMA-based compression program similar to gzip or bzip2
 webpage: https://www.nongnu.org/lzip
 version: 1.26 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.11.30/lzip-1.26-netbsd-10.0-amd64.release.tar.xz 
-bin-sha: 083fbcbbdafc47ca561f442cf05a2499cb15e4fd535239a4618ab81075765044
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.09/lzip-1.26-netbsd-10.0-amd64.release.tar.xz 
+bin-sha: c1196786d06513e3fc8597dfce16bc9cbed4e486826345ab6b6f5f219a878137
