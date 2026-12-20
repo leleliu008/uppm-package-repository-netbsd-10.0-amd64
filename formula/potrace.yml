@@ -1,5 +1,5 @@
 summary: A command-line tool for converting bitmaps to vector graphics
 webpage: https://potrace.sourceforge.io/
-version: 1.16 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.09/potrace-1.16-netbsd-10.0-amd64.release.tar.xz 
-bin-sha: 25f6dbb4ec2f913b7f52636ab77f0be3e2d91ab6524b120d8fdd4c8815c55e7a
+version: 1.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.20/potrace-1.16-netbsd-10.0-amd64.release.tar.xz
+bin-sha: 399e3689778613298c30fbcdbc181fcdef02cd79c7e0e444204993d552e5afc9
