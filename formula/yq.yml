@@ -1,5 +1,5 @@
 summary: A lightweight and portable command-line YAML processor
 webpage: https://mikefarah.gitbook.io/yq
 version: 4.53.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.20/yq-4.53.3-netbsd-10.0-amd64.release.tar.xz
-bin-sha: dbd8f4c55563ae38ae93dfbbb8e86f4982cb9b89f3bde95eee27006db12473e3
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/yq-4.53.3-netbsd-10.0-amd64.release.tar.xz
+bin-sha: 8c49912731bd9c5be6f7a8a94b5d743b9ec4d2cb0e839f1f14dcf2a9c12c6dc4
