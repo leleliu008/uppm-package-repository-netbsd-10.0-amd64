@@ -1,5 +1,5 @@
 summary: A terminal based markdown reader
 webpage: https://github.com/charmbracelet/glow
 version: 3.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/glow-3.1.0-netbsd-10.0-amd64.release.tar.xz
-bin-sha: 16c6bfebbd7a3354c741b8d70a9738a3fd2a60c9282d46f7fa89819e9fab9985
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2027.01.02/glow-3.1.0-netbsd-10.0-amd64.release.tar.xz
+bin-sha: e46bc5fc5f4e1c1acd9f59c770cd1079e526ff5444d6bdce7cee6a9c7e82358e

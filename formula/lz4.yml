@@ -1,5 +1,5 @@
 summary: Extremely Fast Compression algorithm
 webpage: http://www.lz4.org/
-version: 1.11.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/lz4-1.11.1-netbsd-10.0-amd64.release.tar.xz
-bin-sha: cd8a1a1dc3070e396fbb22bd8cbfaae3b0542870c3c2c4221aa235155da25b20
+version: 1.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2027.01.02/lz4-1.12.0-netbsd-10.0-amd64.release.tar.xz
+bin-sha: 309bba8360ac4595d2dea458d9c495d0869d7e4ad5fe72d20d3fc41bfc535464

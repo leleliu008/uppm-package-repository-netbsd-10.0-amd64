@@ -1,5 +1,5 @@
 summary: Convert text between DOS, UNIX, and Mac formats
 webpage: https://waterlander.net/dos2unix/
 version: 7.5.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/dos2unix-7.5.8-netbsd-10.0-amd64.release.tar.xz
-bin-sha: 9764a260cf718bc375d2d9733b6b742b88126d578409279b829eacd1a81a39a7
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2027.01.02/dos2unix-7.5.8-netbsd-10.0-amd64.release.tar.xz
+bin-sha: 9689e8ff2b2ccc985d12104ca89cf9882bc004b7aba0cf2834bb20ebaaac4a0d

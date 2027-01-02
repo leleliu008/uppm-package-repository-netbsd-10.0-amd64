@@ -1,5 +1,5 @@
 summary: A command-line interface that brings github.com functionality to your terminal
 webpage: https://github.com/cli/cli
 version: 2.108.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/gh-2.108.0-netbsd-10.0-amd64.release.tar.xz
-bin-sha: 2c23b04b34ad0f315e7f8bf1b5356c669f078ee012dfc50ec36f136786836830
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2027.01.02/gh-2.108.0-netbsd-10.0-amd64.release.tar.xz
+bin-sha: e2e38bf8314fc5b18ba5dad5b3b39703e2a6c3eff4d3c71bfb7f251f4d561111

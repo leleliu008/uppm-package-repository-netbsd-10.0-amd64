@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
 version: 3.8.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2026.12.26/bsdtar-3.8.12-netbsd-10.0-amd64.release.tar.xz
-bin-sha: 782eac7acea5d175533d1a34c216ee475b966d9a7369afb510147ab61076ee1b
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.0-amd64/releases/download/2027.01.02/bsdtar-3.8.12-netbsd-10.0-amd64.release.tar.xz
+bin-sha: c6db86a230e911721b6c88de7995496dfffb28e272883a1a4ae49d380d18bcc6
